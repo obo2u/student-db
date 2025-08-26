@@ -339,3 +339,9 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 git init
 git remote add origin https://github.com/obo2u/Student-database.git
 git add .
+git commit -m "Initial commit of the database script"
+git push -u origin master
+git push -u origin main
+git branch
+git push -u origin main
+git add .
